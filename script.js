@@ -151,7 +151,7 @@ const rows=[
   { name: "Berkelium", symbol: "Bk", number: 97, color: "skyblue" },
   { name: "Californium", symbol: "Cf", number: 98, color: "skyblue" },
   { name: "Einsteinium", symbol: "Es", number: 99, color: "skyblue" },
-  { name: "Fermium", symbol: "Fm", number: 100, color: "skyblue" },
+    { name: "Fermium", symbol: "Fm", number: 100, color: "skyblue" },
   { name: "Mendelevium", symbol: "Md", number: 101, color: "skyblue" },
   { name: "Nobelium", symbol: "No", number: 102, color: "skyblue" },
   { name: "Lawrencium", symbol: "Lr", number: 103, color: "skyblue" },
